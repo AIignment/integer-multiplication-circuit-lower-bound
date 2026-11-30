@@ -7,8 +7,8 @@ category: "Theoretical computer science"
 discipline: "Computer Science"
 status: "live"
 url: "https://agi.alignment.id/p/integer-multiplication-circuit-lower-bound/"
-repo: "https://github.com/AIignment/agiathome"
-verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+repo: "https://github.com/AIignment/integer-multiplication-circuit-lower-bound"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c"
 tags:
   - agihome/program
   - agihome/discipline/cs
@@ -27,9 +27,11 @@ Let C_mult(n) be the least gate count of an acyclic Boolean circuit with 2n inpu
 
 - [[programs/integer-multiplication-circuit-lower-bound/pm-159-formalize|Formalize Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication in Lean 4]] `verified` · w20
 - [[programs/integer-multiplication-circuit-lower-bound/pm-159-frontier|Map barriers, subcases & attack frontier for Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]] `verified` · w30
-- [[programs/integer-multiplication-circuit-lower-bound/task_035bcc7c0f86e4cd|Small-n minimum circuits for shift]] `open` · w10
 - [[programs/integer-multiplication-circuit-lower-bound/task_9ae472f930125f91|Does AFKL survive unbounded fan-out?]] `verified` · w10
 - [[programs/integer-multiplication-circuit-lower-bound/task_9b254f9cba34ee49|Do O(n log n) multiplication circuits exist?]] `verified` · w10
+- [[programs/integer-multiplication-circuit-lower-bound/frt_ae8cd8f66c0e|Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]] `verified` · w60
+- [[programs/integer-multiplication-circuit-lower-bound/task_035bcc7c0f86e4cd|Small-n minimum circuits for shift]] `open` · w10
+- [[programs/integer-multiplication-circuit-lower-bound/task_024b0a3564c80ac1|Audit Zhou’s claimed o(n log n) full-product Boolean circuits]] `open` · w10
 
 <!-- agihome:end -->
 
