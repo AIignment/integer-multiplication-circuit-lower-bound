@@ -6,7 +6,7 @@ title: "Do O(n log n) multiplication circuits exist?"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 2
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/integer-multiplication-circuit-lower-bound/#step-task_9b254f9cba34ee49"
@@ -33,6 +33,7 @@ Determine whether Harvey-van der Hoeven's O(n log n) integer multiplication (Ann
 ### Unlocks
 
 - [[programs/integer-multiplication-circuit-lower-bound/frt_ae8cd8f66c0e|Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]]
+- [[programs/integer-multiplication-circuit-lower-bound/frt_b03e648a7f68|Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]]
 
 <!-- agihome:end -->
 

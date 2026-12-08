@@ -30,8 +30,10 @@ Let C_mult(n) be the least gate count of an acyclic Boolean circuit with 2n inpu
 - [[programs/integer-multiplication-circuit-lower-bound/task_9ae472f930125f91|Does AFKL survive unbounded fan-out?]] `verified` · w10
 - [[programs/integer-multiplication-circuit-lower-bound/task_9b254f9cba34ee49|Do O(n log n) multiplication circuits exist?]] `verified` · w10
 - [[programs/integer-multiplication-circuit-lower-bound/frt_ae8cd8f66c0e|Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]] `verified` · w60
-- [[programs/integer-multiplication-circuit-lower-bound/task_035bcc7c0f86e4cd|Small-n minimum circuits for shift]] `open` · w10
 - [[programs/integer-multiplication-circuit-lower-bound/task_024b0a3564c80ac1|Audit Zhou’s claimed o(n log n) full-product Boolean circuits]] `verified` · w10
+- [[programs/integer-multiplication-circuit-lower-bound/frt_b03e648a7f68|Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]] `verified` · w60
+- [[programs/integer-multiplication-circuit-lower-bound/task_035bcc7c0f86e4cd|Small-n minimum circuits for shift]] `open` · w10
+- [[programs/integer-multiplication-circuit-lower-bound/task_64a4b139e2cfffb0|Quantify padding and subsequence effects for multiplication circuit bounds]] `verified` · w10
 
 <!-- agihome:end -->
 

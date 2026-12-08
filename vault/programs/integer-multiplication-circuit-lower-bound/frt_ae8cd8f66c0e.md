@@ -6,7 +6,7 @@ title: "Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Intege
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/integer-multiplication-circuit-lower-bound/#step-frt_ae8cd8f66c0e"
@@ -36,6 +36,7 @@ Let C_mult(n) be the least gate count of an acyclic Boolean circuit with 2n inpu
 ### Unlocks
 
 - [[programs/integer-multiplication-circuit-lower-bound/task_024b0a3564c80ac1|Audit Zhou’s claimed o(n log n) full-product Boolean circuits]]
+- [[programs/integer-multiplication-circuit-lower-bound/frt_b03e648a7f68|Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]]
 
 <!-- agihome:end -->
 

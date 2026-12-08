@@ -6,7 +6,7 @@ title: "Formalize Omega(n log n) Boolean Circuit Lower Bound for Integer Multipl
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 6
+downstream: 8
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/integer-multiplication-circuit-lower-bound/#step-pm-159-formalize"
@@ -30,6 +30,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Omega(n
 
 - [[programs/integer-multiplication-circuit-lower-bound/pm-159-frontier|Map barriers, subcases & attack frontier for Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]]
 - [[programs/integer-multiplication-circuit-lower-bound/frt_ae8cd8f66c0e|Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]]
+- [[programs/integer-multiplication-circuit-lower-bound/frt_b03e648a7f68|Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]]
 
 <!-- agihome:end -->
 
