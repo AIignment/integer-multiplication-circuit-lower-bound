@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Omega(n log n) Boolean Circ
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 7
+downstream: 8
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/integer-multiplication-circuit-lower-bound/#step-pm-159-frontier"

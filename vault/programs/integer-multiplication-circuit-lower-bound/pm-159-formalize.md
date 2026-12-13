@@ -6,7 +6,7 @@ title: "Formalize Omega(n log n) Boolean Circuit Lower Bound for Integer Multipl
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 8
+downstream: 9
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/integer-multiplication-circuit-lower-bound/#step-pm-159-formalize"

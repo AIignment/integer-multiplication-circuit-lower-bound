@@ -6,7 +6,7 @@ title: "Quantify padding and subsequence effects for multiplication circuit boun
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 1
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/integer-multiplication-circuit-lower-bound/#step-task_64a4b139e2cfffb0"

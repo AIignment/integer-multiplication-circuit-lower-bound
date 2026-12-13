@@ -6,7 +6,7 @@ title: "Do O(n log n) multiplication circuits exist?"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 4
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/integer-multiplication-circuit-lower-bound/#step-task_9b254f9cba34ee49"

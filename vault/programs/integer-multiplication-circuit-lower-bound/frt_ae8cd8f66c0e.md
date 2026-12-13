@@ -6,7 +6,7 @@ title: "Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Intege
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 3
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/integer-multiplication-circuit-lower-bound/#step-frt_ae8cd8f66c0e"
