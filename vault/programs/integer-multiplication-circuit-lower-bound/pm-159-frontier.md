@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/integer-multiplication-circuit-lower-bound/task_035bcc7c0f86e4cd|Small-n minimum circuits for shift]]
+- [[programs/integer-multiplication-circuit-lower-bound/frt_b69246558d82|Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]]
 - [[programs/integer-multiplication-circuit-lower-bound/task_9ae472f930125f91|Does AFKL survive unbounded fan-out?]]
 - [[programs/integer-multiplication-circuit-lower-bound/task_9b254f9cba34ee49|Do O(n log n) multiplication circuits exist?]]
 - [[programs/integer-multiplication-circuit-lower-bound/frt_ae8cd8f66c0e|Push the frontier: Omega(n log n) Boolean Circuit Lower Bound for Integer Multiplication]]
